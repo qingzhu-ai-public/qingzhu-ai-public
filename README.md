@@ -8,9 +8,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| 青竹 Wiki | 本地项目知识库，支持增量同步和带出处的 RAG 问答，可导出为桌面安装包。 | [产品文档](https://qingzhu-ai-public.github.io/) · [GitHub](https://github.com/qingzhu-ai-public) |
-| 青竹AI 技能与专家 | 10 个已上架技能：查资料、做报告、文稿转 PPT、会议纪要、表格图表、文章配图、封面与原理演示。 | [访问网站](https://qingzhu-ai-public.github.io/) |
 | Qingzhu-BLE | 面向多设备、多协议的 Android BLE SDK，覆盖扫描、连接、收发、重试和批量调度。 | [项目主页](https://qingzhu-ai-public.github.io/qingzhu-ble-android/) · [GitHub](https://github.com/qingzhu-ai-public/qingzhu-ble-android) |
+| 青竹 Buddy | WorkBuddy / CodeBuddy 多账号管理桌面工具，支持账号切换、自动签到和积分刷新。 | [项目主页](https://qingzhu-ai-public.github.io/workbuddy-account-manager-public/) · [GitHub](https://github.com/qingzhu-ai-public/workbuddy-account-manager-public) |
 | 青竹蓝牙学堂 | 蓝牙开发学习网站，涵盖经典蓝牙、BLE 和多平台开发知识。 | [访问网站](https://qingzhu-ai-public.github.io/qingzhu-blue/academy/index.html) · [GitHub](https://github.com/qingzhu-ai-public/qingzhu-blue) |
 
 ## 我怎么工作
